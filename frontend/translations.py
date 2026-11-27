@@ -68,3 +68,42 @@ def tr(key, lang='en'):
     if row is None:
         return str(key) if key is not None else tr('other_sign', lang)
     return row[('en','kn','hi').index(lang if lang in LANGUAGES else 'en')]
+
+# V5 link and email screening: English, Kannada, Hindi.
+ROWS.update({
+ 'intro': ('Check suspicious messages, calls, emails, links or payment requests. Get simple safety advice.', 'ಅನುಮಾನಾಸ್ಪದ ಸಂದೇಶ, ಕರೆ, ಇಮೇಲ್, ಲಿಂಕ್ ಅಥವಾ ಪಾವತಿ ವಿನಂತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಸರಳ ಸುರಕ್ಷತಾ ಸಲಹೆ ಪಡೆಯಿರಿ.', 'संदिग्ध संदेश, कॉल, ईमेल, लिंक या भुगतान अनुरोध जाँचें। आसान सुरक्षा सलाह पाएँ।'),
+ 'url': ('Check a website link', 'ವೆಬ್‌ಸೈಟ್ ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ', 'वेबसाइट लिंक जाँचें'),
+ 'email': ('Check an email', 'ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ', 'ईमेल जाँचें'),
+ 'url_desc': ('Paste a suspicious link without opening it.', 'ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯದೆ ಇಲ್ಲಿ ಹಾಕಿ.', 'संदिग्ध लिंक खोले बिना यहाँ डालें।'),
+ 'email_desc': ('Paste the sender, subject and text of a suspicious email.', 'ಅನುಮಾನಾಸ್ಪದ ಇಮೇಲ್ ಕಳುಹಿಸಿದವರ ವಿಳಾಸ, ವಿಷಯ ಮತ್ತು ಪಠ್ಯ ಹಾಕಿ.', 'संदिग्ध ईमेल का प्रेषक, विषय और संदेश डालें।'),
+ 'url_input': ('Website link', 'ವೆಬ್‌ಸೈಟ್ ಲಿಂಕ್', 'वेबसाइट लिंक'),
+ 'url_limit': ('Only the link structure is checked. No website is opened. We cannot verify reputation or safety.', 'ಲಿಂಕ್ ರಚನೆಯನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ಯಾವುದೇ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯುವುದಿಲ್ಲ. ಅದರ ಸುರಕ್ಷತೆ ಖಚಿತಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.', 'केवल लिंक की बनावट जाँची जाती है। वेबसाइट नहीं खोली जाती। उसकी सुरक्षा या प्रतिष्ठा की पुष्टि नहीं हो सकती।'),
+ 'email_limit': ('Sender identity and attachments are not verified. The English message model is reused for text; it has not been validated on email datasets.', 'ಕಳುಹಿಸಿದವರ ಗುರುತು ಅಥವಾ ಲಗತ್ತುಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದಿಲ್ಲ. ಇಂಗ್ಲಿಷ್ ಸಂದೇಶ ಮಾದರಿಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ; ಇಮೇಲ್ ದತ್ತಾಂಶದಲ್ಲಿ ಪರೀಕ್ಷಿಸಿಲ್ಲ.', 'प्रेषक की पहचान और अटैचमेंट की पुष्टि नहीं होती। अंग्रेज़ी संदेश मॉडल इस्तेमाल होता है; ईमेल डेटासेट पर उसका सत्यापन नहीं हुआ है।'),
+ 'email_sender': ('Sender email address', 'ಕಳುಹಿಸಿದವರ ಇಮೇಲ್ ವಿಳಾಸ', 'प्रेषक का ईमेल पता'),
+ 'email_reply': ('Reply-to address (optional)', 'ಪ್ರತ್ಯುತ್ತರದ ವಿಳಾಸ (ಐಚ್ಛಿಕ)', 'जवाब का ईमेल पता (वैकल्पिक)'),
+ 'email_subject': ('Subject in English', 'ಇಂಗ್ಲಿಷ್ ವಿಷಯ', 'अंग्रेज़ी में विषय'),
+ 'email_body': ('Email text in English', 'ಇಂಗ್ಲಿಷ್ ಇಮೇಲ್ ಪಠ್ಯ', 'अंग्रेज़ी में ईमेल का संदेश'),
+ 'url_invalid': ('Link format could not be checked.', 'ಲಿಂಕ್ ಸ್ವರೂಪ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ.', 'लिंक की बनावट जाँची नहीं जा सकी।'),
+ 'url_http': ('The link uses unencrypted HTTP.', 'ಲಿಂಕ್ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದ HTTP ಬಳಸುತ್ತದೆ.', 'लिंक बिना एन्क्रिप्शन वाला HTTP इस्तेमाल करता है।'),
+ 'url_scheme_unknown': ('The original link does not specify HTTP or HTTPS.', 'ಮೂಲ ಲಿಂಕ್ HTTP ಅಥವಾ HTTPS ಸೂಚಿಸುವುದಿಲ್ಲ.', 'मूल लिंक में HTTP या HTTPS नहीं दिया गया है।'),
+ 'url_userinfo': ('The link contains account-like text before the actual host.', 'ನಿಜವಾದ ಹೋಸ್ಟ್‌ಗೆ ಮೊದಲು ಖಾತೆಯಂತಹ ಪಠ್ಯವಿದೆ.', 'लिंक में वास्तविक होस्ट से पहले खाते जैसा पाठ है।'),
+ 'url_ip': ('The link uses a numeric network address instead of a domain name.', 'ಲಿಂಕ್ ಡೊಮೇನ್ ಬದಲು ಸಂಖ್ಯಾತ್ಮಕ ಜಾಲ ವಿಳಾಸ ಬಳಸುತ್ತದೆ.', 'लिंक डोमेन नाम की जगह संख्यात्मक नेटवर्क पता इस्तेमाल करता है।'),
+ 'url_idn': ('International characters or encoded domain letters; verify the spelling carefully.', 'ಅಂತರರಾಷ್ಟ್ರೀಯ ಅಥವಾ ಸಂಕೇತಿತ ಡೊಮೇನ್ ಅಕ್ಷರಗಳಿವೆ; ಅಕ್ಷರಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಿ.', 'डोमेन में अंतरराष्ट्रीय या एन्कोडेड अक्षर हैं; वर्तनी ध्यान से जाँचें।'),
+ 'url_short': ('A shortened link hides the final destination.', 'ಸಂಕ್ಷಿಪ್ತ ಲಿಂಕ್ ಅಂತಿಮ ವಿಳಾಸವನ್ನು ಮರೆಮಾಡುತ್ತದೆ.', 'छोटा किया गया लिंक अंतिम गंतव्य छिपाता है।'),
+ 'url_port': ('The link uses an unusual network port.', 'ಲಿಂಕ್ ಅಸಾಮಾನ್ಯ ಜಾಲ ಪೋರ್ಟ್ ಬಳಸುತ್ತದೆ.', 'लिंक असामान्य नेटवर्क पोर्ट इस्तेमाल करता है।'),
+ 'url_encoded': ('The link contains encoded characters in its path or query.', 'ಲಿಂಕ್ ಮಾರ್ಗ ಅಥವಾ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಸಂಕೇತಿತ ಅಕ್ಷರಗಳಿವೆ.', 'लिंक के पथ या क्वेरी में एन्कोडेड अक्षर हैं।'),
+ 'url_many_labels': ('The domain has many parts; check the actual destination carefully.', 'ಡೊಮೇನ್ ಹಲವು ಭಾಗಗಳನ್ನು ಹೊಂದಿದೆ; ನಿಜವಾದ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ.', 'डोमेन के कई भाग हैं; वास्तविक गंतव्य ध्यान से जाँचें।'),
+ 'email_sender_invalid': ('Sender address is missing or does not match the supported format.', 'ಕಳುಹಿಸಿದವರ ವಿಳಾಸ ಇಲ್ಲ ಅಥವಾ ಸ್ವರೂಪ ಸರಿಯಾಗಿಲ್ಲ.', 'प्रेषक का पता नहीं है या समर्थित प्रारूप में नहीं है।'),
+ 'email_reply_invalid': ('Reply-to address does not match the supported format.', 'ಪ್ರತ್ಯುತ್ತರ ವಿಳಾಸದ ಸ್ವರೂಪ ಸರಿಯಾಗಿಲ್ಲ.', 'जवाब का पता समर्थित प्रारूप में नहीं है।'),
+ 'email_reply_diff': ('The reply-to domain differs from the sender domain.', 'ಪ್ರತ್ಯುತ್ತರ ಡೊಮೇನ್ ಕಳುಹಿಸಿದವರ ಡೊಮೇನ್‌ಗಿಂತ ಬೇರೆ.', 'जवाब का डोमेन प्रेषक के डोमेन से अलग है।'),
+ 'email_link_limit': ('More than 20 links were found; some were not checked.', '20 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಲಿಂಕ್‌ಗಳಿವೆ; ಕೆಲವು ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ.', '20 से अधिक लिंक मिले; कुछ जाँचे नहीं गए।'),
+ 'email_ml_unavailable': ('Text model unavailable; verify the email independently.', 'ಪಠ್ಯ ಮಾದರಿ ಲಭ್ಯವಿಲ್ಲ; ಇಮೇಲ್ ಅನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಪರಿಶೀಲಿಸಿ.', 'टेक्स्ट मॉडल उपलब्ध नहीं है; ईमेल की स्वतंत्र पुष्टि करें।'),
+ 'link_action': ('Do not click unexpected links or open unexpected attachments. Use a known official website instead.', 'ಅನಿರೀಕ್ಷಿತ ಲಿಂಕ್ ಅಥವಾ ಲಗತ್ತು ತೆರೆಯಬೇಡಿ. ತಿಳಿದಿರುವ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಬಳಸಿ.', 'अनपेक्षित लिंक या अटैचमेंट न खोलें। पहले से ज्ञात आधिकारिक वेबसाइट इस्तेमाल करें।'),
+ 'screen_note': ('These checks are preliminary and do not create an incident report. Use Get help for urgent reporting guidance.', 'ಇವು ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆಗಳು; ಘಟನೆ ವರದಿ ಸೃಷ್ಟಿಸುವುದಿಲ್ಲ. ತುರ್ತು ವರದಿ ಮಾರ್ಗದರ್ಶನಕ್ಕೆ ಸಹಾಯ ವಿಭಾಗ ಬಳಸಿ.', 'ये प्रारंभिक जाँचें हैं, घटना रिपोर्ट नहीं बनातीं। तत्काल रिपोर्टिंग की जानकारी के लिए मदद अनुभाग खोलें।'),
+ 'links_found': ('Links found (HTTP/HTTPS or www)', 'ಕಂಡ ಲಿಂಕ್‌ಗಳು (HTTP/HTTPS ಅಥವಾ www)', 'मिले लिंक (HTTP/HTTPS या www)'),
+})
+
+ROWS.update({
+ "email_include_reply": ("Check a separate Reply-to address (optional)", "ಪ್ರತ್ಯೇಕ ಪ್ರತ್ಯುತ್ತರದ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ (ಐಚ್ಛಿಕ)", "अलग जवाब का ईमेल पता जाँचें (वैकल्पिक)"),
+ "email_reply_help": ("Leave unchecked unless the email header contains a separate Reply-to address. This does not authenticate the sender.", "ಇಮೇಲ್ ಹೆಡರ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಪ್ರತ್ಯುತ್ತರದ ವಿಳಾಸ ಇದ್ದರೆ ಮಾತ್ರ ಆಯ್ಕೆ ಮಾಡಿ. ಇದು ಕಳುಹಿಸಿದವರ ಗುರುತನ್ನು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ.", "ईमेल हेडर में अलग Reply-to पता हो तभी चुनें। इससे प्रेषक की पहचान की पुष्टि नहीं होती।"),
+})

@@ -7,7 +7,7 @@ from core.application_detector import analyze_application
 from security.upi_checker import analyze_upi_payment
 from security.reporting import get_reporting_guidance, generate_incident_report
 
-PAGES = ('home', 'message', 'payment', 'help')
+PAGES = ('home', 'message', 'payment', 'url', 'email', 'help')
 DECISIONS = ('Potential Fraud', 'Manual Verification Required', 'Low Detected Risk', 'Insufficient Information')
 CATEGORY_ACTION = {'Digital Arrest': 'police', 'KYC Fraud': 'bank', 'Courier Fraud': 'parcel', 'UPI Fraud': 'pin'}
 
@@ -192,7 +192,7 @@ def home_page(t):
     st.title('FraudGuard AI')
     st.header(t('tagline'))
     st.write(t('intro'))
-    for page, desc in [('message', 'message_desc'), ('payment', 'upi_desc'), ('help', 'lost')]:
+    for page, desc in [('message', 'message_desc'), ('payment', 'upi_desc'), ('url', 'url_desc'), ('email', 'email_desc'), ('help', 'lost')]:
         with st.container(border=True):
             st.subheader(t(page))
             st.write(t(desc))
@@ -211,4 +211,10 @@ def show_easy_mode():
     if page == 'home': home_page(t)
     elif page == 'message': message_page(t)
     elif page == 'payment': payment_page(t)
+    elif page == 'url':
+        from frontend.link_email_analysis import url_page
+        url_page(t)
+    elif page == 'email':
+        from frontend.link_email_analysis import email_page
+        email_page(t)
     elif page == 'help': report_page(t)
