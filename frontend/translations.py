@@ -136,3 +136,22 @@ ROWS.update({
  'trans_consent': ('I removed private details and want to translate this text on the host computer.', 'ಖಾಸಗಿ ವಿವರ ತೆಗೆದಿದ್ದೇನೆ ಮತ್ತು ಈ ಪಠ್ಯವನ್ನು ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಅನುವಾದಿಸಲು ಬಯಸುತ್ತೇನೆ.', 'मैंने निजी विवरण हटा दिए हैं और इस पाठ का कंप्यूटर पर अनुवाद करना चाहता/चाहती हूँ।'),
  'trans_failed': ('Local translation failed or timed out. Enter a verified English translation manually or ask for help.', 'ಸ್ಥಳೀಯ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ ಅಥವಾ ಸಮಯ ಮೀರಿದೆ. ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಿ ಅಥವಾ ಸಹಾಯ ಕೇಳಿ.', 'स्थानीय अनुवाद विफल रहा या समय सीमा पार हुई। सत्यापित अंग्रेज़ी अनुवाद डालें या मदद लें।'),
 })
+
+ROWS.update({
+ 'ocr_title': ('Read a message screenshot', 'ಸಂದೇಶದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಓದಿ', 'संदेश का स्क्रीनशॉट पढ़ें'),
+ 'ocr_scope': ('PNG or JPEG, up to 5 MB and 12 megapixels. OCR may miss or misread text; it does not check image authenticity.', 'PNG ಅಥವಾ JPEG, 5 MB ಮತ್ತು 12 ಮೆಗಾಪಿಕ್ಸೆಲ್ ವರೆಗೆ. OCR ಪಠ್ಯ ತಪ್ಪಾಗಿ ಓದಬಹುದು; ಚಿತ್ರದ ನೈಜತೆ ಪರಿಶೀಲಿಸುವುದಿಲ್ಲ.', 'PNG या JPEG, अधिकतम 5 MB और 12 मेगापिक्सेल। OCR पाठ गलत पढ़ सकता है; चित्र की प्रामाणिकता नहीं जाँचता।'),
+ 'ocr_privacy': ('Use a fictional or redacted screenshot. Extraction runs on the host computer. Do not upload confidential information.', 'ಕಾಲ್ಪನಿಕ ಅಥವಾ ಖಾಸಗಿ ವಿವರ ತೆಗೆದ ಚಿತ್ರ ಬಳಸಿ. ಪಠ್ಯ ತೆಗೆಯುವುದು ಹೋಸ್ಟ್ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ರಹಸ್ಯ ಮಾಹಿತಿ ಹಾಕಬೇಡಿ.', 'काल्पनिक या निजी विवरण हटाया हुआ चित्र इस्तेमाल करें। पाठ होस्ट कंप्यूटर पर निकाला जाता है। गोपनीय जानकारी अपलोड न करें।'),
+ 'ocr_unavailable': ('OCR is unavailable on this host. Paste the message manually.', 'ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ OCR ಲಭ್ಯವಿಲ್ಲ. ಸಂದೇಶವನ್ನು ಕೈಯಾರೆ ಹಾಕಿ.', 'इस कंप्यूटर पर OCR उपलब्ध नहीं है। संदेश स्वयं डालें।'),
+ 'ocr_language': ('Screenshot text language', 'ಚಿತ್ರದ ಪಠ್ಯದ ಭಾಷೆ', 'स्क्रीनशॉट के पाठ की भाषा'),
+ 'ocr_consent': ('I removed confidential details before uploading.', 'ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಮೊದಲು ರಹಸ್ಯ ವಿವರ ತೆಗೆದಿದ್ದೇನೆ.', 'अपलोड से पहले मैंने गोपनीय विवरण हटा दिए हैं।'),
+ 'ocr_upload': ('Upload a screenshot', 'ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ', 'स्क्रीनशॉट अपलोड करें'),
+ 'ocr_extract': ('Extract text', 'ಪಠ್ಯ ತೆಗೆಯಿರಿ', 'पाठ निकालें'),
+ 'ocr_working': ('Reading screenshot…', 'ಚಿತ್ರ ಓದಲಾಗುತ್ತಿದೆ…', 'स्क्रीनशॉट पढ़ा जा रहा है…'),
+ 'ocr_failed': ('Text extraction failed. Check the image and OCR setup, or enter text manually.', 'ಪಠ್ಯ ತೆಗೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಚಿತ್ರ ಮತ್ತು OCR ವ್ಯವಸ್ಥೆ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಪಠ್ಯವನ್ನು ಕೈಯಾರೆ ಹಾಕಿ.', 'पाठ नहीं निकला। चित्र और OCR सेटअप जाँचें या पाठ स्वयं डालें।'),
+ 'ocr_review_note': ('Compare with the original image. Correct missing words, threats, negation and payment details. Remove unrelated text.', 'ಮೂಲ ಚಿತ್ರದೊಂದಿಗೆ ಹೋಲಿಸಿ. ತಪ್ಪಿದ ಪದ, ಬೆದರಿಕೆ, ನಿರಾಕರಣೆ ಮತ್ತು ಪಾವತಿ ವಿವರ ತಿದ್ದಿ. ಸಂಬಂಧವಿಲ್ಲದ ಪಠ್ಯ ತೆಗೆದುಹಾಕಿ.', 'मूल चित्र से मिलाएँ। छूटे शब्द, धमकी, नकार और भुगतान विवरण सुधारें। असंबंधित पाठ हटाएँ।'),
+ 'ocr_review': ('Extracted text — review or edit', 'ತೆಗೆದ ಪಠ್ಯ — ಪರಿಶೀಲಿಸಿ ಅಥವಾ ತಿದ್ದಿ', 'निकाला गया पाठ — जाँचें या सुधारें'),
+ 'ocr_confirm': ('I checked the extracted text against the screenshot.', 'ಚಿತ್ರದೊಂದಿಗೆ ತೆಗೆದ ಪಠ್ಯ ಪರಿಶೀಲಿಸಿದ್ದೇನೆ.', 'मैंने निकाले गए पाठ का स्क्रीनशॉट से मिलान किया है।'),
+ 'ocr_apply': ('Use reviewed English text', 'ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಪಠ್ಯ ಬಳಸಿ', 'जाँचा हुआ अंग्रेज़ी पाठ इस्तेमाल करें'),
+ 'ocr_applied': ('Text copied to the message field. Select Check now to analyse it.', 'ಪಠ್ಯ ಸಂದೇಶ ಕ್ಷೇತ್ರಕ್ಕೆ ಹಾಕಲಾಗಿದೆ. ಈಗ ಪರಿಶೀಲಿಸಿ ಆಯ್ಕೆಮಾಡಿ.', 'पाठ संदेश फ़ील्ड में डाल दिया गया है। अभी जाँचें चुनें।'),
+ 'ocr_translate': ('Copy the reviewed text (up to 500 characters) into the translation panel below, or enter a verified English translation manually.', 'ಪರಿಶೀಲಿಸಿದ ಪಠ್ಯವನ್ನು (500 ಅಕ್ಷರಗಳವರೆಗೆ) ಕೆಳಗಿನ ಅನುವಾದ ವಿಭಾಗಕ್ಕೆ ನಕಲಿಸಿ ಅಥವಾ ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಿ.', 'जाँचा हुआ पाठ (500 अक्षरों तक) नीचे अनुवाद पैनल में कॉपी करें या सत्यापित अंग्रेज़ी अनुवाद स्वयं डालें।'),
+})

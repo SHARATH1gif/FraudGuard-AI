@@ -90,6 +90,8 @@ def message_page(t):
     st.write(t('message_desc'))
     st.caption(t('trans_message_note'))
     st.caption(t('private'))
+    from frontend.screenshot_panel import show_screenshot_panel
+    show_screenshot_panel(t, clear_assessment)
     from frontend.translation_panel import show_translation_panel
     show_translation_panel(t, clear_assessment)
     source = st.selectbox(t('source'), ['WhatsApp', 'SMS', 'Call'], format_func=t, key='easy_source')
