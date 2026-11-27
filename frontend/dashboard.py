@@ -165,7 +165,7 @@ def show_placeholder(page):
 
 
 
-def run_dashboard():
+def run_technical_dashboard():
 
     load_styles()
 
@@ -235,3 +235,15 @@ def run_dashboard():
         '</div>',
         unsafe_allow_html=True
     )
+
+
+def run_dashboard():
+    # Keep existing technical pages available for judges and regression tests.
+    mode = st.sidebar.radio("View / ನೋಟ / दृश्य", ["Simple", "Technical (English)"],
+        format_func=lambda v: "Simple / ಸರಳ / सरल" if v == "Simple" else "Technical (English)",
+        key="dashboard_view")
+    if mode == "Simple":
+        from frontend.easy_mode import show_easy_mode
+        show_easy_mode()
+    else:
+        run_technical_dashboard()

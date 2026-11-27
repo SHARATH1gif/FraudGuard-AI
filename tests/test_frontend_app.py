@@ -35,7 +35,9 @@ def rerun(at):
 def dashboard():
     from streamlit.testing.v1 import AppTest
 
-    return rerun(AppTest.from_file(str(ROOT / "app.py"), default_timeout=TIMEOUT))
+    at = rerun(AppTest.from_file(str(ROOT / "app.py"), default_timeout=TIMEOUT))
+    at.radio(key="dashboard_view").set_value("Technical (English)")
+    return rerun(at)
 
 
 def navigate(at, page):
