@@ -88,8 +88,10 @@ def fill_message():
 def message_page(t):
     st.title(t('message'))
     st.write(t('message_desc'))
-    st.caption(t('english_only'))
+    st.caption(t('trans_message_note'))
     st.caption(t('private'))
+    from frontend.translation_panel import show_translation_panel
+    show_translation_panel(t, clear_assessment)
     source = st.selectbox(t('source'), ['WhatsApp', 'SMS', 'Call'], format_func=t, key='easy_source')
     st.button(t('example'), key='easy_fill', on_click=fill_message)
     with st.form('easy_message_form'):

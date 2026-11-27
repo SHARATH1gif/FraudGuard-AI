@@ -107,3 +107,32 @@ ROWS.update({
  "email_include_reply": ("Check a separate Reply-to address (optional)", "ಪ್ರತ್ಯೇಕ ಪ್ರತ್ಯುತ್ತರದ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ (ಐಚ್ಛಿಕ)", "अलग जवाब का ईमेल पता जाँचें (वैकल्पिक)"),
  "email_reply_help": ("Leave unchecked unless the email header contains a separate Reply-to address. This does not authenticate the sender.", "ಇಮೇಲ್ ಹೆಡರ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಪ್ರತ್ಯುತ್ತರದ ವಿಳಾಸ ಇದ್ದರೆ ಮಾತ್ರ ಆಯ್ಕೆ ಮಾಡಿ. ಇದು ಕಳುಹಿಸಿದವರ ಗುರುತನ್ನು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ.", "ईमेल हेडर में अलग Reply-to पता हो तभी चुनें। इससे प्रेषक की पहचान की पुष्टि नहीं होती।"),
 })
+
+ROWS.update({
+ 'trans_title': ('Translate a Kannada or Hindi message', 'ಕನ್ನಡ ಅಥವಾ ಹಿಂದಿ ಸಂದೇಶ ಅನುವಾದಿಸಿ', 'कन्नड़ या हिंदी संदेश का अनुवाद करें'),
+ 'trans_message_note': ('The detector is tested on English text. Use a verified English translation or the optional translator below.', 'ಪತ್ತೆ ವ್ಯವಸ್ಥೆಯನ್ನು ಇಂಗ್ಲಿಷ್ ಪಠ್ಯದಲ್ಲಿ ಪರೀಕ್ಷಿಸಲಾಗಿದೆ. ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಅಥವಾ ಕೆಳಗಿನ ಅನುವಾದಕ ಬಳಸಿ.', 'जाँच प्रणाली अंग्रेज़ी पाठ पर परीक्षित है। सत्यापित अंग्रेज़ी अनुवाद या नीचे दिए गए वैकल्पिक अनुवादक का उपयोग करें।'),
+ 'trans_scope': ('Optional Google Cloud translation for fictional or redacted messages. Translation errors can change the assessment.', 'ಕಾಲ್ಪನಿಕ ಅಥವಾ ಖಾಸಗಿ ವಿವರ ತೆಗೆದ ಸಂದೇಶಗಳಿಗೆ Google Cloud ಅನುವಾದ. ಅನುವಾದದ ತಪ್ಪುಗಳು ಫಲಿತಾಂಶ ಬದಲಾಯಿಸಬಹುದು.', 'काल्पनिक या निजी विवरण हटाए गए संदेशों के लिए वैकल्पिक Google Cloud अनुवाद। अनुवाद की गलतियाँ परिणाम बदल सकती हैं।'),
+ 'trans_privacy': ('Text entered here is sent to Google only when you request translation. Remove names, phone numbers, account numbers, links and confidential details first. Do not submit real victim data for this demo.', 'ಅನುವಾದ ಕೇಳಿದಾಗ ಮಾತ್ರ ಇಲ್ಲಿ ಹಾಕಿದ ಪಠ್ಯ Google ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಮೊದಲು ಹೆಸರು, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಖಾತೆ ಸಂಖ್ಯೆ, ಲಿಂಕ್ ಮತ್ತು ರಹಸ್ಯ ವಿವರ ತೆಗೆದುಹಾಕಿ. ಪ್ರದರ್ಶನಕ್ಕೆ ನಿಜವಾದ ಸಂತ್ರಸ್ತರ ಮಾಹಿತಿ ಹಾಕಬೇಡಿ.', 'अनुवाद का अनुरोध करने पर ही यहाँ का पाठ Google को भेजा जाता है। पहले नाम, फ़ोन नंबर, खाता नंबर, लिंक और गोपनीय विवरण हटाएँ। प्रदर्शन में वास्तविक पीड़ितों का डेटा न डालें।'),
+ 'trans_unconfigured': ('Automatic translation is not configured. You can still paste a verified English translation below.', 'ಸ್ವಯಂಚಾಲಿತ ಅನುವಾದ ಸಿದ್ಧವಾಗಿಲ್ಲ. ಕೆಳಗೆ ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಬಹುದು.', 'स्वचालित अनुवाद कॉन्फ़िगर नहीं है। नीचे सत्यापित अंग्रेज़ी अनुवाद डाल सकते हैं।'),
+ 'trans_language': ('Original message language', 'ಮೂಲ ಸಂದೇಶದ ಭಾಷೆ', 'मूल संदेश की भाषा'),
+ 'trans_original': ('Paste fictional or redacted text', 'ಕಾಲ್ಪನಿಕ ಅಥವಾ ಖಾಸಗಿ ವಿವರ ತೆಗೆದ ಪಠ್ಯ ಹಾಕಿ', 'काल्पनिक या निजी विवरण हटाया गया पाठ डालें'),
+ 'trans_consent': ('I removed private details and agree to send this text to Google for translation.', 'ಖಾಸಗಿ ವಿವರ ತೆಗೆದಿದ್ದೇನೆ ಮತ್ತು ಅನುವಾದಕ್ಕಾಗಿ Google ಗೆ ಪಠ್ಯ ಕಳುಹಿಸಲು ಒಪ್ಪುತ್ತೇನೆ.', 'मैंने निजी विवरण हटा दिए हैं और अनुवाद के लिए यह पाठ Google को भेजने पर सहमत हूँ।'),
+ 'trans_button': ('Translate to English', 'ಇಂಗ್ಲಿಷ್‌ಗೆ ಅನುವಾದಿಸಿ', 'अंग्रेज़ी में अनुवाद करें'),
+ 'trans_working': ('Translating…', 'ಅನುವಾದಿಸಲಾಗುತ್ತಿದೆ…', 'अनुवाद हो रहा है…'),
+ 'trans_failed': ('Translation failed. Check your connection or ask the app administrator. Enter a verified English translation manually if needed.', 'ಅನುವಾದ ವಿಫಲವಾಗಿದೆ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿರ್ವಾಹಕರನ್ನು ಕೇಳಿ. ಅಗತ್ಯವಿದ್ದರೆ ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಿ.', 'अनुवाद विफल रहा। कनेक्शन जाँचें या ऐप प्रशासक से पूछें। ज़रूरत हो तो सत्यापित अंग्रेज़ी अनुवाद स्वयं डालें।'),
+ 'trans_review_note': ('Check that the translation preserves threats, negation and payment instructions. If you cannot verify it, ask someone who can.', 'ಅನುವಾದದಲ್ಲಿ ಬೆದರಿಕೆ, ನಿರಾಕರಣೆ ಮತ್ತು ಪಾವತಿ ಸೂಚನೆಗಳು ಸರಿಯಾಗಿವೆಯೇ ನೋಡಿ. ಪರಿಶೀಲಿಸಲಾಗದಿದ್ದರೆ ತಿಳಿದವರ ಸಹಾಯ ಪಡೆಯಿರಿ.', 'जाँचें कि अनुवाद में धमकी, नकार और भुगतान निर्देश सही हैं। पुष्टि न कर पाएँ तो किसी जानकार से मदद लें।'),
+ 'trans_review': ('English translation — review or edit', 'ಇಂಗ್ಲಿಷ್ ಅನುವಾದ — ಪರಿಶೀಲಿಸಿ ಅಥವಾ ತಿದ್ದಿ', 'अंग्रेज़ी अनुवाद — जाँचें या सुधारें'),
+ 'trans_confirm': ('I reviewed the English translation.', 'ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಪರಿಶೀಲಿಸಿದ್ದೇನೆ.', 'मैंने अंग्रेज़ी अनुवाद की जाँच की है।'),
+ 'trans_apply': ('Use reviewed translation', 'ಪರಿಶೀಲಿಸಿದ ಅನುವಾದ ಬಳಸಿ', 'जाँचा हुआ अनुवाद इस्तेमाल करें'),
+ 'trans_applied': ('Translation copied to the message field. Select Check now to analyse it.', 'ಅನುವಾದ ಸಂದೇಶ ಕ್ಷೇತ್ರಕ್ಕೆ ಹಾಕಲಾಗಿದೆ. ವಿಶ್ಲೇಷಿಸಲು ಈಗ ಪರಿಶೀಲಿಸಿ ಆಯ್ಕೆಮಾಡಿ.', 'अनुवाद संदेश फ़ील्ड में डाल दिया गया है। विश्लेषण के लिए अभी जाँचें चुनें।'),
+ 'trans_clear': ('Clear translation fields', 'ಅನುವಾದ ಕ್ಷೇತ್ರ ತೆರವುಗೊಳಿಸಿ', 'अनुवाद फ़ील्ड साफ़ करें'),
+})
+
+# Local translation replaces the cloud option in the public message panel.
+ROWS.update({
+ 'trans_scope': ('Optional local translation of short Kannada or Hindi messages (up to 500 characters). Translation errors can affect the assessment.', 'ಚಿಕ್ಕ ಕನ್ನಡ ಅಥವಾ ಹಿಂದಿ ಸಂದೇಶಗಳ (500 ಅಕ್ಷರಗಳವರೆಗೆ) ಸ್ಥಳೀಯ ಅನುವಾದ. ಅನುವಾದದ ತಪ್ಪುಗಳು ಫಲಿತಾಂಶ ಬದಲಾಯಿಸಬಹುದು.', 'छोटे कन्नड़ या हिंदी संदेशों (500 अक्षरों तक) का स्थानीय अनुवाद। अनुवाद की गलतियाँ परिणाम बदल सकती हैं।'),
+ 'trans_privacy': ('Translation runs on the computer hosting FraudGuard, not through the Google API. Use fictional or redacted text; remove confidential details first.', 'ಅನುವಾದ FraudGuard ಚಾಲನೆಯಲ್ಲಿರುವ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತದೆ, Google API ಮೂಲಕ ಅಲ್ಲ. ಖಾಸಗಿ ವಿವರ ತೆಗೆದ ಅಥವಾ ಕಾಲ್ಪನಿಕ ಪಠ್ಯ ಬಳಸಿ.', 'अनुवाद FraudGuard चलाने वाले कंप्यूटर पर होता है, Google API से नहीं। काल्पनिक या निजी विवरण हटाया हुआ पाठ इस्तेमाल करें।'),
+ 'trans_unconfigured': ('Local translator is not installed on this host. You can still paste a verified English translation below.', 'ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಸ್ಥಳೀಯ ಅನುವಾದಕ ಇಲ್ಲ. ಕೆಳಗೆ ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಬಹುದು.', 'इस कंप्यूटर पर स्थानीय अनुवादक स्थापित नहीं है। नीचे सत्यापित अंग्रेज़ी अनुवाद डाल सकते हैं।'),
+ 'trans_consent': ('I removed private details and want to translate this text on the host computer.', 'ಖಾಸಗಿ ವಿವರ ತೆಗೆದಿದ್ದೇನೆ ಮತ್ತು ಈ ಪಠ್ಯವನ್ನು ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಅನುವಾದಿಸಲು ಬಯಸುತ್ತೇನೆ.', 'मैंने निजी विवरण हटा दिए हैं और इस पाठ का कंप्यूटर पर अनुवाद करना चाहता/चाहती हूँ।'),
+ 'trans_failed': ('Local translation failed or timed out. Enter a verified English translation manually or ask for help.', 'ಸ್ಥಳೀಯ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ ಅಥವಾ ಸಮಯ ಮೀರಿದೆ. ಪರಿಶೀಲಿಸಿದ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ ಹಾಕಿ ಅಥವಾ ಸಹಾಯ ಕೇಳಿ.', 'स्थानीय अनुवाद विफल रहा या समय सीमा पार हुई। सत्यापित अंग्रेज़ी अनुवाद डालें या मदद लें।'),
+})
